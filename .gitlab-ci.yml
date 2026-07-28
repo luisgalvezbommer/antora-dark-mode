@@ -1,0 +1,4 @@
+---
+test:
+  script:
+    - echo "No tests configured yet"
